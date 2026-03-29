@@ -1,6 +1,6 @@
-# bloom_filter4
+# Bloom Filter
 
-Bloom filter with optimal hash count and false positive estimation
+Bloom Filter — zero-dependency, single-file Python CLI.
 
 ## Usage
 
